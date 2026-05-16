@@ -1,70 +1,132 @@
-# Getting Started with Create React App
+# Contador de Cliques
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Projeto desenvolvido utilizando React para implementar um contador de cliques simples.
 
-## Available Scripts
+## 📚 Sobre o Projeto
 
-In the project directory, you can run:
+Este projeto consiste em uma aplicação React que possui um botão e um contador.  
+Cada vez que o botão é clicado, o valor do contador é incrementado em 1.
 
-### `npm start`
+O objetivo deste exercício é praticar conceitos fundamentais do React, como:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Componentes funcionais
+- Hook `useState`
+- Manipulação de eventos
+- Atualização de estado
+- Renderização dinâmica
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🎓 Informações do Curso
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Este projeto faz parte do:
 
-### `npm run build`
+- **Projeto da Trilha 3**
+- **Trilha React**
+- **Fase 8**
+- **Projeto de Certificação**
+- Curso **DevStart**
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🚀 Tecnologias Utilizadas
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- React
+- JavaScript
+- HTML5
+- CSS3
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 📂 Estrutura do Projeto
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+src/
+├── App.js
+├── Contador.jsx
+└── index.js
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## ⚙️ Como Executar o Projeto
 
-## Learn More
+### 1. Clonar o repositório
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+git clone <url-do-repositorio>
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 2. Acessar a pasta do projeto
 
-### Code Splitting
+```bash
+cd contador-cliques
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### 3. Instalar as dependências
 
-### Analyzing the Bundle Size
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### 4. Executar a aplicação
 
-### Making a Progressive Web App
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+A aplicação será aberta no navegador no endereço:
 
-### Advanced Configuration
+```bash
+http://localhost:3000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## 💻 Funcionalidades
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- Exibir contador na tela
+- Incrementar contador ao clicar no botão
+- Atualização dinâmica da interface
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📸 Exemplo da Aplicação
+
+```txt
+Contador: 0
+
+[ Clique aqui ]
+```
+
+Após clicar:
+
+```txt
+Contador: 1
+```
+
+---
+
+## 📖 Conceitos Praticados
+
+### useState
+
+Utilizado para controlar o estado do contador:
+
+```jsx
+const [count, setCount] = useState(0);
+```
+
+### Evento onClick
+
+Responsável por executar a função de incremento:
+
+```jsx
+<button onClick={incrementarContador}>
+```
+
+---
+
+## 👨‍💻 Autor
+
+Projeto desenvolvido por Phillip Eduardo Pimenta Forte para fins de estudo e certificação no curso DevStart.
